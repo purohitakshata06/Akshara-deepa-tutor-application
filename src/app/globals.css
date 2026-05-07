@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 225 30% 97%; /* #F6F7FA */
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 222 72% 50%; /* #245BDB */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 187 81% 44%; /* #15B8CE */
+    --secondary-foreground: 210 40% 98%;
+    --muted: 225 20% 92%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 187 81% 44%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 225 20% 88%;
+    --input: 225 20% 88%;
+    --ring: 222 72% 50%;
+    --radius: 0.75rem;
+    --chart-1: 222 72% 50%;
+    --chart-2: 187 81% 44%;
+    --chart-3: 199 89% 48%;
+    --chart-4: 251 91% 74%;
+    --chart-5: 316 70% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline font-bold;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.radar-chart-container .recharts-polar-grid-concentric-path {
+  @apply stroke-muted;
+}
